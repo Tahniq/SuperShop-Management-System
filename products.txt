@@ -1,0 +1,17 @@
+Biscuit-15-46
+Water-10-87
+Shemai-50-113
+Chips-20-40
+Chocolate-30-59
+Juice-25-50
+Milk-35-124
+Bread-40-70
+Rice-60-80
+Sugar-50-90
+Salt-10-100
+Oil-90-51
+Eggs-12-75
+Tea-60-52
+Coffee-80-40
+Soap-25-71
+Toothpaste-35-64
